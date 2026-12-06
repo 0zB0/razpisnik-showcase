@@ -2,7 +2,7 @@
 
 **Review Slovenian public tenders against a company profile. See why a tender is relevant and which participation requirements still need evidence.**
 
-[Ožbej Bohanec’s website](https://ozbejbohanec.com/) · [Engineering portfolio](https://ozbejbohanec.com/projects/) · [Watch the 15-second walkthrough](media/walkthrough.mp4)
+[Ožbej Bohanec’s website](https://ozbejbohanec.com/) · [Razpisnik case study](https://ozbejbohanec.com/projects/razpisnik-public-procurement/) · [Watch the 15-second walkthrough](media/walkthrough.mp4)
 
 ![Razpisnik showing a fictional energy-monitoring tender scored at 72 out of 100 for relevance, with document completeness marked unknown](razpisnik-demo.png)
 
